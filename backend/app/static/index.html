@@ -1,0 +1,119 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LexResearch | Legal Research Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">L</div>
+                <div>
+                    <h2>LexResearch</h2>
+                    <span>LEGAL INTELLIGENCE</span>
+                </div>
+            </div>
+
+            <button class="new-research" onclick="newResearch()">+ New Research</button>
+
+            <nav>
+                <p class="nav-label">WORKSPACE</p>
+                <button class="nav-item active" onclick="showView('research', this)">⌕ &nbsp; Legal Research</button>
+                <button class="nav-item" onclick="showView('threads', this)">▤ &nbsp; Research Threads</button>
+                <button class="nav-item" onclick="showView('library', this)">▣ &nbsp; Document Library</button>
+                <button class="nav-item" onclick="showView('usage', this)">◷ &nbsp; Usage & Logs</button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="user-card">
+                    <div class="avatar" id="user-avatar">U</div>
+                    <div>
+                        <strong id="user-email">Not logged in</strong>
+                        <span>Researcher</span>
+                    </div>
+                </div>
+                <button class="nav-item" onclick="logout()">↪ &nbsp; Sign out</button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="topbar">
+                <div>
+                    <span class="eyebrow">LEGAL RESEARCH WORKSPACE</span>
+                    <h1 id="page-title">Legal Research</h1>
+                </div>
+                <div class="status"><span></span> Research assistant</div>
+            </header>
+
+            <section id="login-view" class="login-section">
+                <div class="login-card">
+                    <div class="brand-icon large">L</div>
+                    <h2>Welcome to LexResearch</h2>
+                    <p>Sign in to access your legal research workspace.</p>
+                    <label>Email address</label>
+                    <input id="login-email" type="email" placeholder="you@example.com">
+                    <label>Password</label>
+                    <input id="login-password" type="password" placeholder="Enter your password">
+                    <button class="primary-btn full" onclick="login()">Sign in</button>
+                    <p id="login-message" class="message"></p>
+                </div>
+            </section>
+
+            <section id="research-view" class="view hidden">
+                <div class="welcome">
+                    <div>
+                        <span class="eyebrow">RESEARCH ASSISTANT</span>
+                        <h2>What legal provision are you researching?</h2>
+                        <p>Ask questions grounded in your official legal document corpus.</p>
+                    </div>
+                </div>
+
+                <div class="research-card">
+                    <label for="thread-id">Research thread ID</label>
+                    <input id="thread-id" type="number" placeholder="Create or select a thread">
+                    <label for="question">Your legal research question</label>
+                    <textarea id="question" rows="4" placeholder="e.g. What are the obligations of a Data Fiduciary under the DPDP Act, 2023?"></textarea>
+                    <div class="research-actions">
+                        <span>Answers are grounded in retrieved legal provisions.</span>
+                        <button class="primary-btn" onclick="askQuestion()">Research question →</button>
+                    </div>
+                </div>
+
+                <div id="answer-area" class="answer-area hidden"></div>
+            </section>
+
+            <section id="threads-view" class="view hidden">
+                <div class="section-heading">
+                    <h2>Your research matters</h2>
+                    <button class="primary-btn" onclick="createThread()">+ Create thread</button>
+                </div>
+                <div id="threads-list" class="data-list"></div>
+            </section>
+
+            <section id="library-view" class="view hidden">
+                <div class="section-heading">
+                    <h2>Legal document library</h2>
+                </div>
+                <p class="muted">Official legal documents available in the research corpus.</p>
+                <div id="documents-list" class="data-list"></div>
+                <div id="sections-list"></div>
+            </section>
+
+            <section id="usage-view" class="view hidden">
+                <div class="section-heading">
+                    <h2>AI usage and performance</h2>
+                    <button class="secondary-btn" onclick="loadUsage()">Refresh</button>
+                </div>
+                <div id="usage-list" class="data-list"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+</html>

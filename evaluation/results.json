@@ -1,0 +1,2054 @@
+{
+    "summary": {
+        "dataset_name": "Legal Research Assistant Retrieval Evaluation",
+        "dataset_version": "1.0",
+        "total_questions": 40,
+        "precision_at_5": 0.20500000000000013,
+        "recall_at_5": 1.0,
+        "mrr": 0.9395833333333334,
+        "questions_with_relevant_result": 40
+    },
+    "results": [
+        {
+            "id": "IT-01",
+            "question": "How can a subscriber authenticate an electronic record under the IT Act?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "3"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "3",
+                    "section_heading": "Authentication of electronic records.",
+                    "score": 0.8392036380117815
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "11",
+                    "section_heading": "Attribution of electronic records.",
+                    "score": 0.8059449554147298
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "13",
+                    "section_heading": "Time and place of despatch and receipt of electronic record.",
+                    "score": 0.7612112903256656
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "14",
+                    "section_heading": "Secure electronic record.",
+                    "score": 0.7465213090778918
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "7",
+                    "section_heading": "Retention of electronic records",
+                    "score": 0.7386840429342212
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "IT-02",
+            "question": "When is an electronic record legally recognised as satisfying a requirement that information be in writing?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "4"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "4",
+                    "section_heading": "Legal recognition of electronic records.",
+                    "score": 0.8905468197186722
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "7",
+                    "section_heading": "Retention of electronic records",
+                    "score": 0.8897201809890807
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "11",
+                    "section_heading": "Attribution of electronic records.",
+                    "score": 0.8119031047021418
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "6",
+                    "section_heading": "Use of electronic records and digital signatures in Government and its agencies.",
+                    "score": 0.8082407908215928
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "13",
+                    "section_heading": "Time and place of despatch and receipt of electronic record.",
+                    "score": 0.8021005895556932
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "IT-03",
+            "question": "How does the Act recognise a digital signature where another law requires a signature?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "5"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "5",
+                    "section_heading": "Legal recognition of digital signatures.",
+                    "score": 0.8681572449139592
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "10",
+                    "section_heading": "Power to make rules by Central Government in respect of digital signature.",
+                    "score": 0.8625584468794817
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "35",
+                    "section_heading": "Certifying Authority to issue Digital Signature Certificate.",
+                    "score": 0.8562518163517099
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "36",
+                    "section_heading": "Representations upon issuance of Digital Signature Certificate.",
+                    "score": 0.8559258320246687
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "38",
+                    "section_heading": "Revocation of Digital Signature Certificate.",
+                    "score": 0.8486535267891653
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "IT-04",
+            "question": "How may government offices use electronic records and digital signatures for filing forms, issuing licences, and receiving payments?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "6"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "6",
+                    "section_heading": "Use of electronic records and digital signatures in Government and its agencies.",
+                    "score": 0.8497558292966456
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "10",
+                    "section_heading": "Power to make rules by Central Government in respect of digital signature.",
+                    "score": 0.6396112614162264
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "87",
+                    "section_heading": "Power of Central Government to make rules.",
+                    "score": 0.5667826045721139
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "3",
+                    "section_heading": "Authentication of electronic records.",
+                    "score": 0.5494555941950215
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "7",
+                    "section_heading": "Retention of electronic records",
+                    "score": 0.5454560744498371
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "IT-05",
+            "question": "What conditions must be met for electronic records to satisfy a legal requirement to retain documents for a specified period?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "7"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "7",
+                    "section_heading": "Retention of electronic records",
+                    "score": 0.8890705324119668
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "4",
+                    "section_heading": "Legal recognition of electronic records.",
+                    "score": 0.8495002138384937
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "6",
+                    "section_heading": "Use of electronic records and digital signatures in Government and its agencies.",
+                    "score": 0.7782196945869191
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "11",
+                    "section_heading": "Attribution of electronic records.",
+                    "score": 0.6588747802882667
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "9",
+                    "section_heading": "Sections 6, 7 and 8 not to confer right to insist document should be accepted in electronic form.",
+                    "score": 0.6444456906658409
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "IT-06",
+            "question": "In what circumstances is an electronic record attributed to its originator?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "11"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "11",
+                    "section_heading": "Attribution of electronic records.",
+                    "score": 0.8357580933991593
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "6",
+                    "section_heading": "Use of electronic records and digital signatures in Government and its agencies.",
+                    "score": 0.787471661189561
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "13",
+                    "section_heading": "Time and place of despatch and receipt of electronic record.",
+                    "score": 0.7383506880280363
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "3",
+                    "section_heading": "Authentication of electronic records.",
+                    "score": 0.715034668316811
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "14",
+                    "section_heading": "Secure electronic record.",
+                    "score": 0.7062455462938763
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "IT-07",
+            "question": "How may an acknowledgement of receipt of an electronic record be given, and what happens if acknowledgement is required but not received?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "12"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "13",
+                    "section_heading": "Time and place of despatch and receipt of electronic record.",
+                    "score": 0.8730298533542493
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "12",
+                    "section_heading": "Acknowledgement of receipt",
+                    "score": 0.8132113569462749
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "11",
+                    "section_heading": "Attribution of electronic records.",
+                    "score": 0.7541457207759852
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "7",
+                    "section_heading": "Retention of electronic records",
+                    "score": 0.7309296255796202
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "6",
+                    "section_heading": "Use of electronic records and digital signatures in Government and its agencies.",
+                    "score": 0.6852707701774264
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 2,
+            "reciprocal_rank": 0.5
+        },
+        {
+            "id": "IT-08",
+            "question": "How does the Act determine the time and place of dispatch and receipt of an electronic record?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "13"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "13",
+                    "section_heading": "Time and place of despatch and receipt of electronic record.",
+                    "score": 0.8814978674726193
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "7",
+                    "section_heading": "Retention of electronic records",
+                    "score": 0.6177225405306224
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "6",
+                    "section_heading": "Use of electronic records and digital signatures in Government and its agencies.",
+                    "score": 0.6069115577104913
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "11",
+                    "section_heading": "Attribution of electronic records.",
+                    "score": 0.5879310895333971
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "14",
+                    "section_heading": "Secure electronic record.",
+                    "score": 0.5800284153350103
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "IT-09",
+            "question": "What duties does a subscriber have to protect the private key linked to a Digital Signature Certificate?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "42"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "42",
+                    "section_heading": "Control of private key.",
+                    "score": 0.9169229107284383
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "41",
+                    "section_heading": "Acceptance of Digital Signature Certificate.",
+                    "score": 0.7425837134530522
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "36",
+                    "section_heading": "Representations upon issuance of Digital Signature Certificate.",
+                    "score": 0.7182632370945613
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "38",
+                    "section_heading": "Revocation of Digital Signature Certificate.",
+                    "score": 0.6975242194387754
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "37",
+                    "section_heading": "Suspension of Digital Signature Certificate.",
+                    "score": 0.6842599126380247
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "IT-10",
+            "question": "What kinds of unauthorised acts involving a computer or computer network can lead to compensation under the Act?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "43"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "43",
+                    "section_heading": "Penalty for damage to computer, computer system, etc.",
+                    "score": 0.7948897466655027
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "44",
+                    "section_heading": "Amendments to certain Acts.",
+                    "score": 0.7898700556623626
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "75",
+                    "section_heading": "Act to apply for offence or contravention committed outside India.",
+                    "score": 0.7185631871985563
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "79",
+                    "section_heading": "Network service providers not to be liable in certain cases.",
+                    "score": 0.6983173254032865
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "29",
+                    "section_heading": "Access to computers and data.",
+                    "score": 0.6722981102921228
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "IT-11",
+            "question": "What does the Act provide about tampering with computer source documents?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "65"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "65",
+                    "section_heading": "Tampering with computer source documents.",
+                    "score": 0.8252014077398371
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "43",
+                    "section_heading": "Penalty for damage to computer, computer system, etc.",
+                    "score": 0.6098020197166436
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "66",
+                    "section_heading": "Hacking with computer system.",
+                    "score": 0.5800186488859018
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "29",
+                    "section_heading": "Access to computers and data.",
+                    "score": 0.5589579512470998
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "79",
+                    "section_heading": "Network service providers not to be liable in certain cases.",
+                    "score": 0.5381981135134659
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "IT-12",
+            "question": "Which provision addresses computer-related offences commonly referred to as hacking under the original Act text?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "66"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "66",
+                    "section_heading": "Hacking with computer system.",
+                    "score": 0.7750561918065465
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "75",
+                    "section_heading": "Act to apply for offence or contravention committed outside India.",
+                    "score": 0.7722397360975919
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "44",
+                    "section_heading": "Amendments to certain Acts.",
+                    "score": 0.7342730874702244
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "3",
+                    "section_heading": "Application of Act.",
+                    "score": 0.7183609134835174
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "78",
+                    "section_heading": "Power to investigate offences.",
+                    "score": 0.6944506264058288
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "IT-13",
+            "question": "When can an intermediary claim protection from liability for third-party information under the IT Act, and what due-diligence connection is relevant?",
+            "question_type": "single_section",
+            "expected_document_id": 1,
+            "expected_section_numbers": [
+                "79"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "79",
+                    "section_heading": "Network service providers not to be liable in certain cases.",
+                    "score": 0.7468059403244574
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "2",
+                    "section_heading": "Definitions",
+                    "score": 0.6573635267310882
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "69",
+                    "section_heading": "Directions of Controller to a subscriber to extend facilities to decrypt information.",
+                    "score": 0.6570666086904532
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "75",
+                    "section_heading": "Act to apply for offence or contravention committed outside India.",
+                    "score": 0.6212487483349826
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "43",
+                    "section_heading": "Penalty for damage to computer, computer system, etc.",
+                    "score": 0.5552664107363326
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-01",
+            "question": "What are the grounds on which a Data Fiduciary may process personal data under the DPDP Act?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "4"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "4",
+                    "section_heading": "Grounds for processing personal data.",
+                    "score": 0.8372036365658757
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "9",
+                    "section_heading": "Processing of personal data of children.",
+                    "score": 0.7978067802736866
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "8",
+                    "section_heading": "General obligations of Data Fiduciary.",
+                    "score": 0.7678121607140032
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "16",
+                    "section_heading": "Processing of personal data outside India.",
+                    "score": 0.7451303816821532
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "10",
+                    "section_heading": "Additional obligations of Significant Data Fiduciary.",
+                    "score": 0.7355669759431303
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-02",
+            "question": "What information must be provided to a Data Principal in a notice before or in connection with seeking consent?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "5"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "11",
+                    "section_heading": "Right to access information about personal data.",
+                    "score": 0.8758843443643987
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "15",
+                    "section_heading": "Duties of Data Principal.",
+                    "score": 0.838245202439101
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "5",
+                    "section_heading": "Notice.",
+                    "score": 0.8173819565462094
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "6",
+                    "section_heading": "Consent.",
+                    "score": 0.7679648971822977
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "8",
+                    "section_heading": "General obligations of Data Fiduciary.",
+                    "score": 0.7212440530139825
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 3,
+            "reciprocal_rank": 0.3333333333333333
+        },
+        {
+            "id": "DPDP-03",
+            "question": "What requirements apply to a valid request for consent and how may consent be withdrawn?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "6"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "6",
+                    "section_heading": "Consent.",
+                    "score": 0.8427141318717764
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "75",
+                    "section_heading": "Act to apply for offence or contravention committed outside India.",
+                    "score": 0.6432145361161725
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "11",
+                    "section_heading": "Right to access information about personal data.",
+                    "score": 0.6007256209952281
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4A",
+                    "section_heading": "Verification of online real money game",
+                    "score": 0.5946497188133746
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "5",
+                    "section_heading": "Notice.",
+                    "score": 0.5939291176811123
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-04",
+            "question": "What are the categories of certain legitimate uses for processing personal data without consent?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "7"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "4",
+                    "section_heading": "Grounds for processing personal data.",
+                    "score": 0.8502459032468163
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "7",
+                    "section_heading": "Certain legitimate uses.",
+                    "score": 0.8182883998884106
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "9",
+                    "section_heading": "Processing of personal data of children.",
+                    "score": 0.7794013113286878
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "16",
+                    "section_heading": "Processing of personal data outside India.",
+                    "score": 0.7318420483478919
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "11",
+                    "section_heading": "Right to access information about personal data.",
+                    "score": 0.6770687587282732
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 2,
+            "reciprocal_rank": 0.5
+        },
+        {
+            "id": "DPDP-05",
+            "question": "What general obligations does the Act place on a Data Fiduciary, including security safeguards and breach-related duties?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "8"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "8",
+                    "section_heading": "General obligations of Data Fiduciary.",
+                    "score": 0.8904974741247476
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "10",
+                    "section_heading": "Additional obligations of Significant Data Fiduciary.",
+                    "score": 0.7813976410855024
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "15",
+                    "section_heading": "Duties of Data Principal.",
+                    "score": 0.6515011575294702
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "11",
+                    "section_heading": "Right to access information about personal data.",
+                    "score": 0.5727273743705834
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "9",
+                    "section_heading": "Processing of personal data of children.",
+                    "score": 0.560274882972676
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-06",
+            "question": "What special requirements apply when a Data Fiduciary processes personal data of children?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "9"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "9",
+                    "section_heading": "Processing of personal data of children.",
+                    "score": 0.9187285262990055
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "8",
+                    "section_heading": "General obligations of Data Fiduciary.",
+                    "score": 0.7032081098841627
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "11",
+                    "section_heading": "Right to access information about personal data.",
+                    "score": 0.6923861291181881
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "10",
+                    "section_heading": "Additional obligations of Significant Data Fiduciary.",
+                    "score": 0.6740836524835654
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "12",
+                    "section_heading": "Right to correction and erasure of personal data.",
+                    "score": 0.6553970106936505
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-07",
+            "question": "What additional obligations may apply to a Significant Data Fiduciary?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "10"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "10",
+                    "section_heading": "Additional obligations of Significant Data Fiduciary.",
+                    "score": 0.8977962988883506
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "8",
+                    "section_heading": "General obligations of Data Fiduciary.",
+                    "score": 0.7374585121058652
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "9",
+                    "section_heading": "Processing of personal data of children.",
+                    "score": 0.5927389677359838
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "11",
+                    "section_heading": "Right to access information about personal data.",
+                    "score": 0.5889686539339389
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "12",
+                    "section_heading": "Right to correction and erasure of personal data.",
+                    "score": 0.5577659512506994
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-08",
+            "question": "What information may a Data Principal request about personal data being processed and the entities with which it has been shared?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "11"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "11",
+                    "section_heading": "Right to access information about personal data.",
+                    "score": 0.8741683662619645
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "12",
+                    "section_heading": "Right to correction and erasure of personal data.",
+                    "score": 0.720276312501736
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "4",
+                    "section_heading": "Grounds for processing personal data.",
+                    "score": 0.676338606104321
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "15",
+                    "section_heading": "Duties of Data Principal.",
+                    "score": 0.6637467239033286
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "8",
+                    "section_heading": "General obligations of Data Fiduciary.",
+                    "score": 0.6626910895798649
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-09",
+            "question": "What rights does a Data Principal have to correction, completion, updating and erasure of personal data?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "12"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "12",
+                    "section_heading": "Right to correction and erasure of personal data.",
+                    "score": 0.9320716118908197
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "15",
+                    "section_heading": "Duties of Data Principal.",
+                    "score": 0.7131781629500653
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "11",
+                    "section_heading": "Right to access information about personal data.",
+                    "score": 0.6722751228581567
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "4",
+                    "section_heading": "Grounds for processing personal data.",
+                    "score": 0.6540528295606665
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "9",
+                    "section_heading": "Processing of personal data of children.",
+                    "score": 0.6089827163965166
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-10",
+            "question": "What must a Data Fiduciary provide for grievance redressal under the Act?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "13"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "13",
+                    "section_heading": "Right of grievance redressal.",
+                    "score": 0.9156732663399246
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "10",
+                    "section_heading": "Additional obligations of Significant Data Fiduciary.",
+                    "score": 0.8690901461555682
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "8",
+                    "section_heading": "General obligations of Data Fiduciary.",
+                    "score": 0.8496075362301578
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "15",
+                    "section_heading": "Duties of Data Principal.",
+                    "score": 0.6802623420309342
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "3",
+                    "section_heading": "Application of Act.",
+                    "score": 0.6449236057662057
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-11",
+            "question": "What is the Data Principal's right to nominate another individual?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "14"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "14",
+                    "section_heading": "Right to nominate.",
+                    "score": 0.8868739153739656
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "11",
+                    "section_heading": "Right to access information about personal data.",
+                    "score": 0.8052760038151249
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "12",
+                    "section_heading": "Right to correction and erasure of personal data.",
+                    "score": 0.7938548555331622
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "8",
+                    "section_heading": "General obligations of Data Fiduciary.",
+                    "score": 0.6986269090958871
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "15",
+                    "section_heading": "Duties of Data Principal.",
+                    "score": 0.6933795051207535
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-12",
+            "question": "What duties must a Data Principal perform under the Act?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "15"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "15",
+                    "section_heading": "Duties of Data Principal.",
+                    "score": 0.9243089522393154
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "8",
+                    "section_heading": "General obligations of Data Fiduciary.",
+                    "score": 0.6806700253848394
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "10",
+                    "section_heading": "Additional obligations of Significant Data Fiduciary.",
+                    "score": 0.6790387538939372
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "4",
+                    "section_heading": "Grounds for processing personal data.",
+                    "score": 0.6224689357476886
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "11",
+                    "section_heading": "Right to access information about personal data.",
+                    "score": 0.6123501412633406
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-13",
+            "question": "What does the Act say about transferring personal data outside India?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "16"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "16",
+                    "section_heading": "Processing of personal data outside India.",
+                    "score": 0.9115568415115924
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "75",
+                    "section_heading": "Act to apply for offence or contravention committed outside India.",
+                    "score": 0.7615996075799732
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "3",
+                    "section_heading": "Application of Act.",
+                    "score": 0.6516952970689247
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "11",
+                    "section_heading": "Right to access information about personal data.",
+                    "score": 0.6416011752118609
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "4",
+                    "section_heading": "Grounds for processing personal data.",
+                    "score": 0.6297780475805854
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-14",
+            "question": "What exemptions from the Act's provisions are specified in the Act?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "17"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "17",
+                    "section_heading": "Exemptions.",
+                    "score": 0.8108028588696629
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "75",
+                    "section_heading": "Act to apply for offence or contravention committed outside India.",
+                    "score": 0.7291420749522024
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "81",
+                    "section_heading": "Act to have overriding effect.",
+                    "score": 0.713656677569523
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "3",
+                    "section_heading": "Application of Act.",
+                    "score": 0.710094992345611
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "94",
+                    "section_heading": "Amendment of Act 2 of 1934.",
+                    "score": 0.7094479185898981
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "DPDP-15",
+            "question": "What monetary penalties may be imposed for contraventions under the Act, and where are they specified?",
+            "question_type": "single_section",
+            "expected_document_id": 2,
+            "expected_section_numbers": [
+                "33"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "33",
+                    "section_heading": "Penalties.",
+                    "score": 0.8775766137370968
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "63",
+                    "section_heading": "Compounding of contraventions.",
+                    "score": 0.8123976429471931
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "34",
+                    "section_heading": "Crediting sums realised by way of penalties to Consolidated Fund of India.",
+                    "score": 0.7675002174791081
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "94",
+                    "section_heading": "Amendment of Act 2 of 1934.",
+                    "score": 0.6862659854700126
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "7",
+                    "section_heading": "Non-observance of Rules.—Where an intermediary fails to observe these rules, the",
+                    "score": 0.6832398970456597
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "ITR-01",
+            "question": "What due-diligence obligations apply generally to an intermediary under the 2021 Rules?",
+            "question_type": "single_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "3"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "7",
+                    "section_heading": "Non-observance of Rules.—Where an intermediary fails to observe these rules, the",
+                    "score": 0.7948001399517219
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4B",
+                    "section_heading": "Applicability of certain obligations after an initial period.—The obligations under rules",
+                    "score": 0.7746037426967338
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4",
+                    "section_heading": "Additional due diligence to be observed by significant social media intermediary 2[and online gaming intermediary]",
+                    "score": 0.709826445008037
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "3",
+                    "section_heading": "Due diligence by an intermediary",
+                    "score": 0.7097050672578671
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4C",
+                    "section_heading": "Obligations in relation to online game other than online real money game",
+                    "score": 0.6972658157825093
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 4,
+            "reciprocal_rank": 0.25
+        },
+        {
+            "id": "ITR-02",
+            "question": "What additional due diligence must a significant social media intermediary observe?",
+            "question_type": "single_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "4"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4",
+                    "section_heading": "Additional due diligence to be observed by significant social media intermediary 2[and online gaming intermediary]",
+                    "score": 0.8977421473442012
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "5",
+                    "section_heading": "Additional due diligence to be observed by an intermediary in relation to news and current affairs content",
+                    "score": 0.7624536009257661
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "3",
+                    "section_heading": "Due diligence by an intermediary",
+                    "score": 0.7278315719697857
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "6",
+                    "section_heading": "Notification of other intermediary",
+                    "score": 0.5377534551473073
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "7",
+                    "section_heading": "Non-observance of Rules.—Where an intermediary fails to observe these rules, the",
+                    "score": 0.5280687300231439
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "ITR-03",
+            "question": "When do certain obligations under Rules 3 and 4 apply to online games after designation of self-regulatory bodies?",
+            "question_type": "single_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "4B"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4B",
+                    "section_heading": "Applicability of certain obligations after an initial period.—The obligations under rules",
+                    "score": 0.9085543154079698
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4A",
+                    "section_heading": "Verification of online real money game",
+                    "score": 0.6721394478889765
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4C",
+                    "section_heading": "Obligations in relation to online game other than online real money game",
+                    "score": 0.6647628598580171
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4",
+                    "section_heading": "Additional due diligence to be observed by significant social media intermediary 2[and online gaming intermediary]",
+                    "score": 0.6076473150648954
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "12",
+                    "section_heading": "Self-regulating body",
+                    "score": 0.5134056904977057
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "ITR-04",
+            "question": "In what circumstances may obligations be imposed on an intermediary in relation to an online game other than an online real money game?",
+            "question_type": "single_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "4C"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4C",
+                    "section_heading": "Obligations in relation to online game other than online real money game",
+                    "score": 0.8894769550290025
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4A",
+                    "section_heading": "Verification of online real money game",
+                    "score": 0.6643758576610603
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4",
+                    "section_heading": "Additional due diligence to be observed by significant social media intermediary 2[and online gaming intermediary]",
+                    "score": 0.6503753845541735
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "3",
+                    "section_heading": "Due diligence by an intermediary",
+                    "score": 0.5734333309454946
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "6",
+                    "section_heading": "Notification of other intermediary",
+                    "score": 0.5440954755671059
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "ITR-05",
+            "question": "What additional disclosure or verification-related duties apply to intermediaries in relation to publishers of news and current affairs content?",
+            "question_type": "single_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "5"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "5",
+                    "section_heading": "Additional due diligence to be observed by an intermediary in relation to news and current affairs content",
+                    "score": 0.9124857517626699
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4",
+                    "section_heading": "Additional due diligence to be observed by significant social media intermediary 2[and online gaming intermediary]",
+                    "score": 0.5495165066308682
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "19",
+                    "section_heading": "Disclosure of Information",
+                    "score": 0.5318219497432652
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "8",
+                    "section_heading": "Application of this Part",
+                    "score": 0.5149081070689628
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "2",
+                    "section_heading": "Definitions",
+                    "score": 0.4960329955670934
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "ITR-06",
+            "question": "What is the consequence under the Rules if an intermediary fails to observe the prescribed rules?",
+            "question_type": "single_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "7"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "7",
+                    "section_heading": "Non-observance of Rules.—Where an intermediary fails to observe these rules, the",
+                    "score": 0.8570814757872085
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4",
+                    "section_heading": "Additional due diligence to be observed by significant social media intermediary 2[and online gaming intermediary]",
+                    "score": 0.6692457149239516
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "5",
+                    "section_heading": "Additional due diligence to be observed by an intermediary in relation to news and current affairs content",
+                    "score": 0.6395780605767345
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "3",
+                    "section_heading": "Due diligence by an intermediary",
+                    "score": 0.5754350207310979
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "6",
+                    "section_heading": "Notification of other intermediary",
+                    "score": 0.5398103285145043
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "ITR-07",
+            "question": "What Code of Ethics must publishers covered by Part III observe, and what three-tier structure supports adherence?",
+            "question_type": "single_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "9"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "9",
+                    "section_heading": "Observance and adherence to the Code",
+                    "score": 0.8800359911487894
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "APPENDIX-1",
+                    "section_heading": "Appendix — CODE OF ETHICS",
+                    "score": 0.702403902853818
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "7",
+                    "section_heading": "Non-observance of Rules.—Where an intermediary fails to observe these rules, the",
+                    "score": 0.5903435689588561
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "14",
+                    "section_heading": "Inter-Departmental Committee",
+                    "score": 0.5793583281120447
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "5",
+                    "section_heading": "Additional due diligence to be observed by an intermediary in relation to news and current affairs content",
+                    "score": 0.570173813299872
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "ITR-08",
+            "question": "How must a publisher acknowledge and process a grievance about content under the Code of Ethics?",
+            "question_type": "single_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "10"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "10",
+                    "section_heading": "Furnishing and processing of grievance",
+                    "score": 0.9116816536692496
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "APPENDIX-1",
+                    "section_heading": "Appendix — CODE OF ETHICS",
+                    "score": 0.7719772508983693
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "9",
+                    "section_heading": "Observance and adherence to the Code",
+                    "score": 0.6856216279565455
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "3A",
+                    "section_heading": "Appeal to Grievance Appellate Committee(s)",
+                    "score": 0.6369060151566899
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "12",
+                    "section_heading": "Self-regulating body",
+                    "score": 0.5997103321226829
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "ITR-09",
+            "question": "What grievance redressal mechanism and responsibilities must a publisher establish at Level I?",
+            "question_type": "single_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "11"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "11",
+                    "section_heading": "Self-Regulating mechanism at Level I",
+                    "score": 0.9038798260174652
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "10",
+                    "section_heading": "Furnishing and processing of grievance",
+                    "score": 0.7732359112985603
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "13",
+                    "section_heading": "Right of grievance redressal.",
+                    "score": 0.7341868765081974
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "13",
+                    "section_heading": "Oversight mechanism",
+                    "score": 0.6668518471229447
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "3A",
+                    "section_heading": "Appeal to Grievance Appellate Committee(s)",
+                    "score": 0.6335727088307916
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "ITR-10",
+            "question": "What functions does the Ministry perform under the oversight mechanism for publishers and self-regulating bodies?",
+            "question_type": "single_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "13"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "13",
+                    "section_heading": "Oversight mechanism",
+                    "score": 0.9070174575694536
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "12",
+                    "section_heading": "Self-regulating body",
+                    "score": 0.7617633664669627
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "11",
+                    "section_heading": "Self-Regulating mechanism at Level I",
+                    "score": 0.7158990128292358
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "18",
+                    "section_heading": "Functions of Controller.",
+                    "score": 0.5393355488180753
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "4A",
+                    "section_heading": "Verification of online real money game",
+                    "score": 0.5329194237764534
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "ITR-11",
+            "question": "What procedure is followed for issuing a direction to delete, modify or block specific content?",
+            "question_type": "single_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "15"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "15",
+                    "section_heading": "Procedure for issuing of direction",
+                    "score": 0.8445774669570312
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "16",
+                    "section_heading": "Blocking of information in case of emergency",
+                    "score": 0.5804377443758486
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "28",
+                    "section_heading": "Procedure to be followed by Board.",
+                    "score": 0.5764140823107593
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "17",
+                    "section_heading": "Review of directions issued",
+                    "score": 0.5281817715212669
+                },
+                {
+                    "document_id": 2,
+                    "document_title": "Digital Personal Data Protection Act, 2023",
+                    "section_number": "37",
+                    "section_heading": "Power of Central Government to issue directions.",
+                    "score": 0.5015716843957793
+                }
+            ],
+            "relevant_retrieved_count": 1,
+            "precision_at_5": 0.2,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        },
+        {
+            "id": "ITR-12",
+            "question": "What emergency procedure may be used to block information, and what subsequent review is required?",
+            "question_type": "multi_section",
+            "expected_document_id": 3,
+            "expected_section_numbers": [
+                "16",
+                "17"
+            ],
+            "retrieved": [
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "16",
+                    "section_heading": "Blocking of information in case of emergency",
+                    "score": 0.8809137928825941
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "15",
+                    "section_heading": "Procedure for issuing of direction",
+                    "score": 0.5881021830702742
+                },
+                {
+                    "document_id": 3,
+                    "document_title": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+                    "section_number": "17",
+                    "section_heading": "Review of directions issued",
+                    "score": 0.5867670069937928
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "69",
+                    "section_heading": "Directions of Controller to a subscriber to extend facilities to decrypt information.",
+                    "score": 0.547962647045813
+                },
+                {
+                    "document_id": 1,
+                    "document_title": "Information Technology Act, 2000 (Original Gazette Text)",
+                    "section_number": "58",
+                    "section_heading": "Procedure and powers of the Cyber Appellate Tribunal.",
+                    "score": 0.5399015035989516
+                }
+            ],
+            "relevant_retrieved_count": 2,
+            "precision_at_5": 0.4,
+            "recall_at_5": 1.0,
+            "first_relevant_rank": 1,
+            "reciprocal_rank": 1.0
+        }
+    ]
+}

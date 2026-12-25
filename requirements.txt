@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic[email]
+python-dotenv
+google-genai
+fastembed
+PyJWT
+pwdlib[argon2]
+PyMuPDF
+python-multipart
+pytest

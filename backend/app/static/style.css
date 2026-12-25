@@ -1,0 +1,576 @@
+:root {
+    --navy: #14243a;
+    --navy-light: #203650;
+    --accent: #b58a52;
+    --background: #f5f6f8;
+    --surface: #ffffff;
+    --text: #243247;
+    --muted: #7b8797;
+    --border: #e6e9ee;
+    --green: #25845b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 255px;
+    background: var(--navy);
+    color: white;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px 32px;
+}
+
+.brand-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    background: var(--accent);
+    color: white;
+    border-radius: 10px;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.brand h2 {
+    font-size: 17px;
+    letter-spacing: .3px;
+}
+
+.brand span {
+    display: block;
+    font-size: 9px;
+    color: #b7c3d0;
+    letter-spacing: 1.5px;
+    margin-top: 4px;
+}
+
+.new-research {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #52637a;
+    border-radius: 8px;
+    background: var(--navy-light);
+    color: white;
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.new-research:hover {
+    background: #304863;
+}
+
+.nav-label, .eyebrow {
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.nav-label {
+    padding: 0 10px 12px;
+    color: #91a0b2;
+}
+
+.nav-item {
+    width: 100%;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 10px;
+    text-align: left;
+    color: #c4cfdb;
+    background: transparent;
+    margin-bottom: 5px;
+}
+
+.nav-item:hover, .nav-item.active {
+    background: #293d56;
+    color: white;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.user-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 5px;
+    border-top: 1px solid #34475d;
+    margin-top: 20px;
+}
+
+.avatar {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #425a73;
+    color: white;
+}
+
+.user-card strong {
+    font-size: 11px;
+    display: block;
+    max-width: 155px;
+    overflow-wrap: anywhere;
+}
+
+.user-card span {
+    font-size: 10px;
+    color: #aab8c7;
+}
+
+.main-content {
+    flex: 1;
+    padding: 35px 5%;
+    min-width: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 23px;
+    margin-bottom: 35px;
+}
+
+.topbar h1 {
+    font-size: 25px;
+    margin-top: 7px;
+}
+
+.status {
+    color: var(--green);
+    font-size: 12px;
+    background: #e8f4ee;
+    padding: 9px 13px;
+    border-radius: 20px;
+}
+
+.status span {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--green);
+    margin-right: 6px;
+}
+
+.welcome {
+    margin: 25px 0;
+}
+
+.welcome h2 {
+    font-size: 24px;
+    margin: 12px 0 8px;
+}
+
+.welcome p, .muted {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.research-card, .login-card, .data-card, .answer-area {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 20px rgba(20, 36, 58, .035);
+}
+
+.research-card {
+    max-width: 850px;
+}
+
+label {
+    display: block;
+    font-size: 12px;
+    font-weight: 650;
+    margin: 16px 0 8px;
+}
+
+input, textarea {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 12px;
+    color: var(--text);
+    background: #fff;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(181, 138, 82, .1);
+}
+
+textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.research-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.research-actions span {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.primary-btn, .secondary-btn {
+    border: none;
+    border-radius: 7px;
+    padding: 12px 17px;
+    font-weight: 650;
+    font-size: 12px;
+}
+
+.primary-btn {
+    background: var(--navy);
+    color: white;
+}
+
+.primary-btn:hover {
+    background: var(--navy-light);
+}
+
+.secondary-btn {
+    background: #e9edf2;
+    color: var(--navy);
+}
+
+.full {
+    width: 100%;
+    margin-top: 22px;
+}
+
+.login-section {
+    min-height: 65vh;
+    display: grid;
+    place-items: center;
+}
+
+.login-card {
+    width: min(100%, 390px);
+    padding: 35px;
+}
+
+.login-card h2 {
+    margin-top: 20px;
+    font-size: 21px;
+}
+
+.login-card > p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 8px 0 20px;
+}
+
+.brand-icon.large {
+    width: 48px;
+    height: 48px;
+}
+
+.message {
+    margin-top: 12px !important;
+    font-size: 12px !important;
+}
+
+.view.hidden, .hidden {
+    display: none !important;
+}
+
+.answer-area {
+    max-width: 850px;
+    margin-top: 25px;
+    line-height: 1.7;
+}
+
+.answer-area h3 {
+    margin-bottom: 15px;
+}
+
+.answer-text {
+    white-space: pre-wrap;
+    font-size: 14px;
+}
+
+.citation {
+    border-left: 3px solid var(--accent);
+    background: #faf8f4;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 0 7px 7px 0;
+    font-size: 12px;
+}
+
+.citation p {
+    margin-top: 8px;
+    color: #596579;
+}
+
+.citation a {
+    color: #315f91;
+    overflow-wrap: anywhere;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: 20px;
+}
+
+.data-list {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.data-card {
+    padding: 18px;
+    font-size: 13px;
+}
+
+.data-card h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.data-card p {
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.data-card button {
+    margin-top: 12px;
+    margin-right: 8px;
+}
+
+#sections-list {
+    margin-top: 20px;
+}
+
+.error {
+    color: #b42318;
+}
+
+.success {
+    color: var(--green);
+}
+
+@media (max-width: 760px) {
+    .app-container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .brand {
+        padding-bottom: 15px;
+    }
+
+    .sidebar nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .nav-label {
+        width: 100%;
+    }
+
+    .nav-item {
+        width: auto;
+        margin: 0;
+    }
+
+    .sidebar-bottom {
+        margin-top: 10px;
+    }
+
+    .main-content {
+        padding: 22px 16px;
+    }
+
+    .topbar {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .research-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
+
+/* Compact legal answer formatting */
+.answer-area {
+    line-height: 1.5;
+    padding: 24px 28px;
+}
+
+.answer-text {
+    white-space: normal;
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.answer-text h1,
+.answer-text h2,
+.answer-text h3 {
+    margin: 16px 0 8px;
+    line-height: 1.3;
+}
+
+.answer-text p {
+    margin: 5px 0 9px;
+}
+
+.answer-text ol,
+.answer-text ul {
+    margin: 6px 0 10px 24px;
+    padding-left: 12px;
+}
+
+.answer-text li {
+    margin: 4px 0;
+    padding-left: 3px;
+}
+
+.answer-text li p {
+    margin: 3px 0;
+}
+
+.answer-text strong {
+    color: #172b45;
+}
+
+.answer-area > h3 {
+    margin: 18px 0 10px;
+}
+
+.citation {
+    margin-top: 10px;
+    padding: 14px 17px;
+    line-height: 1.5;
+}
+
+.citation p {
+    margin-top: 5px;
+}
+
+/* Remove excessive Markdown spacing */
+.answer-text {
+    line-height: 1.35 !important;
+    white-space: normal !important;
+}
+
+.answer-text p {
+    margin: 0 0 6px !important;
+    padding: 0 !important;
+}
+
+.answer-text h1,
+.answer-text h2,
+.answer-text h3,
+.answer-text h4 {
+    margin: 10px 0 5px !important;
+    padding: 0 !important;
+    line-height: 1.25 !important;
+}
+
+.answer-text ul,
+.answer-text ol {
+    margin: 4px 0 8px 22px !important;
+    padding: 0 !important;
+}
+
+.answer-text li {
+    margin: 2px 0 !important;
+    padding: 0 !important;
+    line-height: 1.4 !important;
+}
+
+.answer-text li p {
+    margin: 0 0 3px !important;
+}
+
+.answer-text br {
+    display: none;
+}
+
+.answer-area > h3 {
+    margin: 12px 0 8px !important;
+}
+html, body {
+    min-height: 100%;
+}
+
+.app-container {
+    min-height: 100vh;
+    align-items: stretch;
+}
+
+.sidebar {
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    overflow-y: auto;
+}
+
+.main-content {
+    min-height: 100vh;
+    min-width: 0;
+}
